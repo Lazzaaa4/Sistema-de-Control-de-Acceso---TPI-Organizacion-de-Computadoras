@@ -1,0 +1,24 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+#include "driver/gpio.h"
+#define CLAVE_CORRECTA "2580"
+#define LONGITUD_MAXIMA_CLAVE 8
+#define MAX_INTENTOS 3
+#define TIEMPO_BLOQUEO_MS 10000
+#define SENSOR_NIVEL_ACTIVO 0
+#define LED_ENCENDIDO 0
+#define LED_APAGADO   1
+#define SENSOR_IR GPIO_NUM_0
+#define LED_ESPERANDO GPIO_NUM_1
+#define LED_CONCEDIDO GPIO_NUM_21
+#define LED_DENEGADO  GPIO_NUM_20
+#define LED_BLOQUEO   GPIO_NUM_10
+#define R1 GPIO_NUM_2
+#define R2 GPIO_NUM_3
+#define R3 GPIO_NUM_4
+#define R4 GPIO_NUM_5
+#define L1 GPIO_NUM_6
+#define L2 GPIO_NUM_7
+#define L3 GPIO_NUM_8
+#define L4 GPIO_NUM_9
+#endif
